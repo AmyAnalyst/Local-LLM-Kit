@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/README.md
+!/preflight.py
+!/demo.py
+!/test_demo.py
